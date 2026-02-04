@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm corrently pursuing MCA at Gverment MCA College MANINAGAR, Ahmedabad<br>I'm Corrently learning <br>CORE JAVA and its Frameworks<br>Skills<br>PHP <br>JavaScript<br>Node.JS<br>React<br>
+i'm corrently pursuing MCA at Gverment MCA College MANINAGAR, Ahmedabad<br>I'm Corrently learning <br>CORE JAVA and its Frameworks<br>
 
 
 ## 🌐 Socials:
